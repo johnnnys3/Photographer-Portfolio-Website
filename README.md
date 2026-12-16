@@ -29,7 +29,7 @@ cd Photographer-Portfolio-Website
 npm install
 ```
 
-Create a `.env.local` file with your Supabase credentials:
+Copy `.env.example` to `.env.local` and fill in your Supabase credentials:
 
 ```env
 NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
